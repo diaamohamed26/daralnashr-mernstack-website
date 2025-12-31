@@ -1,0 +1,122 @@
+[
+  {
+    "title": "كتاب التفكير الإبداعي",
+    "author": null,
+    "description": "كتاب يساعد على تطوير التفكير الإبداعي لدى القراء.",
+    "cover": "https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=400&q=80",
+    "file": "",
+    "category": "تنمية بشرية",
+    "price": 25,
+    "status": "published"
+  },
+  {
+    "title": "رحلة العلم والمعرفة",
+    "author": null,
+    "description": "كتاب يشرح أهم المفاهيم العلمية بأسلوب بسيط.",
+    "cover": "https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=400&q=80",
+    "file": "",
+    "category": "علوم",
+    "price": 30,
+    "status": "published"
+  },
+  {
+    "title": "أساسيات البرمجة",
+    "author": null,
+    "description": "تعلم البرمجة خطوة بخطوة للمبتدئين.",
+    "cover": "https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=400&q=80",
+    "file": "",
+    "category": "برمجة",
+    "price": 35,
+    "status": "published"
+  },
+  {
+    "title": "الذكاء الاصطناعي في حياتنا",
+    "author": null,
+    "description": "كيف يؤثر الذكاء الاصطناعي على حياتنا اليومية.",
+    "cover": "https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=400&q=80",
+    "file": "",
+    "category": "تكنولوجيا",
+    "price": 40,
+    "status": "published"
+  },
+  {
+    "title": "التاريخ الإسلامي",
+    "author": null,
+    "description": "نظرة شاملة على أهم الأحداث التاريخية في العالم الإسلامي.",
+    "cover": "https://images.unsplash.com/photo-1553729784-e91953dec042?auto=format&fit=crop&w=400&q=80",
+    "file": "",
+    "category": "تاريخ",
+    "price": 28,
+    "status": "published"
+  },
+  {
+    "title": "فن إدارة الوقت",
+    "author": null,
+    "description": "استراتيجيات عملية لتنظيم الوقت وزيادة الإنتاجية.",
+    "cover": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=400&q=80",
+    "file": "",
+    "category": "تنمية بشرية",
+    "price": 22,
+    "status": "published"
+  },
+  {
+    "title": "الفيزياء الحديثة",
+    "author": null,
+    "description": "شرح مبسط لمبادئ الفيزياء الحديثة والتطبيقات العملية لها.",
+    "cover": "https://images.unsplash.com/photo-1559757175-57087d5f7c0e?auto=format&fit=crop&w=400&q=80",
+    "file": "",
+    "category": "علوم",
+    "price": 38,
+    "status": "published"
+  },
+  {
+    "title": "رحلة في الفضاء",
+    "author": null,
+    "description": "استكشاف أسرار الكون والكواكب والنجوم بطريقة شيقة.",
+    "cover": "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=400&q=80",
+    "file": "",
+    "category": "تكنولوجيا",
+    "price": 33,
+    "status": "published"
+  },
+  {
+    "title": "علم النفس الحديث",
+    "author": null,
+    "description": "مبادئ علم النفس وتطبيقاته العملية في حياتنا اليومية.",
+    "cover": "https://images.unsplash.com/photo-1508923567004-3a6b8004f3d1?auto=format&fit=crop&w=400&q=80",
+    "file": "",
+    "category": "تنمية بشرية",
+    "price": 29,
+    "status": "published"
+  },
+  {
+    "title": "تصميم واجهات المستخدم",
+    "author": null,
+    "description": "تعلم أساسيات تصميم واجهات المستخدم وتجربة المستخدم UX/UI.",
+    "cover": "https://images.unsplash.com/photo-1505685296765-3a2736de412f?auto=format&fit=crop&w=400&q=80",
+    "file": "",
+    "category": "برمجة",
+    "price": 36,
+    "status": "published"
+  },
+  {
+    "title": "الاقتصاد المبسط",
+    "author": null,
+    "description": "شرح مفاهيم الاقتصاد بطريقة مبسطة وسهلة الفهم.",
+    "cover": "https://images.unsplash.com/photo-1509021436665-8f07dbf5bf1d?auto=format&fit=crop&w=400&q=80",
+    "file": "",
+    "category": "علوم",
+    "price": 31,
+    "status": "published"
+  },
+  {
+    "title": "الرحلة البحرية",
+    "author": null,
+    "description": "قصص ومغامرات في أعماق البحار والمحيطات.",
+    "cover": "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=400&q=80",
+    "file": "",
+    "category": "تاريخ",
+    "price": 27,
+    "status": "published"
+  }
+]
